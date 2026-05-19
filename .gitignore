@@ -28,3 +28,6 @@ dist-ssr
 
 # vercel cli project linkage
 .vercel
+
+# claude code local artifacts
+.claude/
