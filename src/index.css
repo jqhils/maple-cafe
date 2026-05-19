@@ -1,0 +1,44 @@
+:root {
+  --accent: #f7a8c0;
+  --bg: #0d0b12;
+  --fg: #f4eee7;
+  --muted: rgba(244, 238, 231, 0.62);
+  --glass: rgba(20, 16, 24, 0.42);
+  --glass-line: rgba(255, 255, 255, 0.14);
+  font-family:
+    'Avenir Next', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue',
+    sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
